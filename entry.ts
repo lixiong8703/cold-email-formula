@@ -5,11 +5,11 @@
 export const entry = `SUBJECT (pick one):
 1. [First name], quick idea for [Company]'s [pain point]
 2. How [similar company] cut [pain point] by a third
-3. Worth a look, [First name]?
+3. [Company] + [outcome in 4 words]?
 
 Hi [First name],
 
-Saw [Company] just [trigger: hired 5 reps / opened a second office / launched X] — congrats. Teams at that stage usually tell us [pain point] quietly eats about 6 hours a week per person.
+Saw [Company] just [trigger: hired 5 reps / opened a second office / launched X] — congrats. Teams at that stage usually tell us [pain point] quietly eats a few hours a week per person.
 
 We help [role]s fix that without adding headcount: [one-line outcome, e.g. "every follow-up sent on time, automatically"]. [Similar company] saw [result] in the first month.
 
